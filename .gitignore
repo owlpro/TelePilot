@@ -1,0 +1,12 @@
+.env
+.agents/
+.codex/
+.git-real/
+.venv/
+__pycache__/
+*.py[cod]
+*.session
+*.session-journal
+data/
+*.sqlite3
+*.db
